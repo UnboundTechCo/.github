@@ -10,6 +10,8 @@ UnboundTech UG (haftungsbeschränkt) is a forward-thinking German technology com
 
 Our team of expert developers, AI specialists, and technology consultants brings decades of combined experience building scalable solutions that drive business growth. We focus on delivering measurable business value through high-quality, reliable software and AI systems.
 
+![Cover](images/cover.png)
+
 ---
 
 ## What we do
