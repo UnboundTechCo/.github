@@ -46,7 +46,7 @@ We welcome contributors. Please follow these guidelines:
 
 ## Security & Reporting
 
-If you discover a security vulnerability, please report it privately to `security@unboundtech.com`. We will respond as quickly as possible.
+If you discover a security vulnerability, please report it privately to `security@unboundtech.de`. We will respond as quickly as possible.
 
 ---
 
