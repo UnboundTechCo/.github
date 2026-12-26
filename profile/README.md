@@ -1,7 +1,7 @@
 # UnboundTech UG
 
 [![Website](https://img.shields.io/badge/website-unboundtech.de-lightgrey)](https://unboundtech.de)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
+[![License: see each repository](https://img.shields.io/badge/license-see%20each%20repository-blue.svg)](#license)
 [![Status](https://img.shields.io/badge/status-active-brightgreen)](#)
 
 ## About
@@ -52,7 +52,7 @@ If you discover a security vulnerability, please report it privately to `securit
 
 ## License
 
-Our projects are open source - unless otherwise stated in their repositories - and distributed under the **MIT License**. See the `LICENSE` file for details.
+Every repository states its own license. The [Defyx VPN client](https://github.com/UnboundTechCo/defyxVPN) is open source under the **GNU General Public License, version 3**. If a repository has no license, please ask us before you use its code: `legal@unboundtech.de`.
 
 ---
 
